@@ -2,15 +2,15 @@
   "version": 1,
   "url": "",
   "scheme": "http",
-  "stage_path": "/__stage/82c3811c754d56ec01e11d293c924298",
+  "stage_path": "/__stage/a1324f68702d7363012fe1a366b60af7",
   "stage_query": "",
   "discovery_url": "https://raw.githubusercontent.com/Anon-Host26/Simple-Webserver/refs/heads/main/host",
-  "stage_key": "ok3VJGmxvCRCSpl1iluwOkvylIPOGX53MhWv9h8vXjA=",
-  "token": "82c3811c754d56ec01e11d293c924298",
-  "size": 21834780,
-  "sha256": "051f49695fc6cfba1fe59b7e1a8e63d4e0d27c7135683045c226d6270c296a3f",
+  "stage_key": "NiITkcdZX+avXbL8pmep3R5xLYaj66fPoBYnFrCe6vE=",
+  "token": "a1324f68702d7363012fe1a366b60af7",
+  "size": 21826076,
+  "sha256": "756238725b5afece12dfd51114c0624c942c26c7ca839dc86574c68689a5984f",
   "abi": 1,
-  "listener_id": "80682e2415014bc58473859457974c71",
-  "build_id": "bd7aedc764f84ad99b12b40f4b471691",
-  "created_at": "2026-12-21T15:18:40.778364+00:00"
+  "listener_id": "73d35413847f4b51a81f2d7db1ad9de8",
+  "build_id": "7ae81b00d1744b14ac796ded12c8c648",
+  "created_at": "2026-12-24T14:00:59.029078+00:00"
 }
